@@ -1,0 +1,2377 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Project-Id-Version: MagPal\n"
+"POT-Creation-Date: 2025-07-27 21:24+0530\n"
+"PO-Revision-Date: 2025-07-27 21:23+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: style.css\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: 404.php:31 setup/theme-options.php:1036
+msgid "Oops! That page can not be found."
+msgstr ""
+
+#: 404.php:40 setup/theme-options.php:1040
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr ""
+
+#. translators: 1: Post title
+#: comments.php:38
+#, php-format
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#: comments.php:46
+#, php-format
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:75
+msgid "Comments are closed."
+msgstr ""
+
+#. translators: %s: Year and site name.
+#: footer.php:86
+#, php-format
+msgid "Copyright &copy; %s"
+msgstr ""
+
+#: footer.php:86
+msgid "Y"
+msgstr ""
+
+#. translators: %s: Theme author.
+#: footer.php:88
+#, php-format
+msgid "Design by %s"
+msgstr ""
+
+#: footer.php:104 footer.php:106
+msgid "Scroll to Top"
+msgstr ""
+
+#: header.php:66 setup/theme-functions.php:134
+msgid "Primary Menu"
+msgstr ""
+
+#: header.php:87 setup/theme-functions.php:1246 setup/theme-functions.php:1257
+#: setup/theme-functions.php:1318 setup/theme-options.php:299
+#: setup/theme-options.php:315
+msgid "Menu"
+msgstr ""
+
+#: header.php:97
+msgid "Search Button"
+msgstr ""
+
+#: header.php:98
+msgid "Search"
+msgstr ""
+
+#: header.php:104
+msgid "Sidebar Button"
+msgstr ""
+
+#: header.php:105
+msgid "Sidebar"
+msgstr ""
+
+#: header.php:131
+msgid "Close Search"
+msgstr ""
+
+#: index.php:39 setup/theme-options.php:443
+msgid "Recent Posts"
+msgstr ""
+
+#: search.php:35 setup/theme-options.php:1024
+msgid "Search Results for:"
+msgstr ""
+
+#: searchform.php:14
+msgctxt "label"
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:17
+msgctxt "submit button"
+msgid "&#xf002;"
+msgstr ""
+
+#: setup/theme-functions.php:135 setup/theme-functions.php:1314
+msgid "Secondary Menu"
+msgstr ""
+
+#: setup/theme-functions.php:393
+msgid "Off-Canvas Sidebar"
+msgstr ""
+
+#: setup/theme-functions.php:394
+msgid "Widgets in this area will appear in the off-canvas sidebar."
+msgstr ""
+
+#: setup/theme-functions.php:402
+msgid "Top Full Width Widgets (Default HomePage)"
+msgstr ""
+
+#: setup/theme-functions.php:403
+msgid ""
+"This full-width widget area is located after the header of your website. "
+"Widgets of this widget area are displayed on the default homepage of your "
+"website (when you are showing your latest posts on homepage)."
+msgstr ""
+
+#: setup/theme-functions.php:411
+msgid "Top Full Width Widgets (Everywhere)"
+msgstr ""
+
+#: setup/theme-functions.php:412
+msgid ""
+"This full-width widget area is located after the header of your website. "
+"Widgets of this widget area are displayed on every page of your website."
+msgstr ""
+
+#: setup/theme-functions.php:420
+msgid "Bottom Full Width Widgets (Default HomePage)"
+msgstr ""
+
+#: setup/theme-functions.php:421
+msgid ""
+"This full-width widget area is located before the footer of your website. "
+"Widgets of this widget area are displayed on the default homepage of your "
+"website (when you are showing your latest posts on homepage)."
+msgstr ""
+
+#: setup/theme-functions.php:429
+msgid "Bottom Full Width Widgets (Everywhere)"
+msgstr ""
+
+#: setup/theme-functions.php:430
+msgid ""
+"This full-width widget area is located before the footer of your website. "
+"Widgets of this widget area are displayed on every page of your website."
+msgstr ""
+
+#: setup/theme-functions.php:438
+msgid "Single Post Bottom Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:439
+msgid ""
+"This widget area is located at the bottom of single post of any post type "
+"(except attachments and pages)."
+msgstr ""
+
+#: setup/theme-functions.php:447
+msgid "Footer Top Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:448
+msgid "This widget area is located on the top of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:456
+msgid "Footer 1 Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:457
+msgid "This widget area is the column 1 of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:465
+msgid "Footer 2 Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:466
+msgid "This widget area is the column 2 of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:474
+msgid "Footer 3 Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:475
+msgid "This widget area is the column 3 of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:483
+msgid "Footer 4 Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:484
+msgid "This widget area is the column 4 of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:492
+msgid "Footer 5 Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:493
+msgid "This widget area is the column 5 of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:501
+msgid "Footer Bottom Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:502
+msgid ""
+"This widget area is located on the bottom of the footer of your website."
+msgstr ""
+
+#: setup/theme-functions.php:510
+msgid "404 Page Widgets"
+msgstr ""
+
+#: setup/theme-functions.php:511
+msgid "This widget area is located on the 404(not found) page of your website."
+msgstr ""
+
+#: setup/theme-functions.php:592
+msgid "X Button"
+msgstr ""
+
+#: setup/theme-functions.php:592
+msgid "X"
+msgstr ""
+
+#: setup/theme-functions.php:594
+msgid "Facebook Button"
+msgstr ""
+
+#: setup/theme-functions.php:594
+msgid "Facebook"
+msgstr ""
+
+#: setup/theme-functions.php:596
+msgid "Threads Button"
+msgstr ""
+
+#: setup/theme-functions.php:596
+msgid "Threads"
+msgstr ""
+
+#: setup/theme-functions.php:598
+msgid "Pinterest Button"
+msgstr ""
+
+#: setup/theme-functions.php:598
+msgid "Pinterest"
+msgstr ""
+
+#: setup/theme-functions.php:600
+msgid "Linkedin Button"
+msgstr ""
+
+#: setup/theme-functions.php:600
+msgid "Linkedin"
+msgstr ""
+
+#: setup/theme-functions.php:602
+msgid "Instagram Button"
+msgstr ""
+
+#: setup/theme-functions.php:602
+msgid "Instagram"
+msgstr ""
+
+#: setup/theme-functions.php:604
+msgid "Flickr Button"
+msgstr ""
+
+#: setup/theme-functions.php:604
+msgid "Flickr"
+msgstr ""
+
+#: setup/theme-functions.php:606
+msgid "Youtube Button"
+msgstr ""
+
+#: setup/theme-functions.php:606
+msgid "Youtube"
+msgstr ""
+
+#: setup/theme-functions.php:608
+msgid "Vimeo Button"
+msgstr ""
+
+#: setup/theme-functions.php:608
+msgid "Vimeo"
+msgstr ""
+
+#: setup/theme-functions.php:610
+msgid "SoundCloud Button"
+msgstr ""
+
+#: setup/theme-functions.php:610
+msgid "SoundCloud"
+msgstr ""
+
+#: setup/theme-functions.php:612
+msgid "Messenger Button"
+msgstr ""
+
+#: setup/theme-functions.php:612
+msgid "Messenger"
+msgstr ""
+
+#: setup/theme-functions.php:614
+msgid "WhatsApp Button"
+msgstr ""
+
+#: setup/theme-functions.php:614
+msgid "WhatsApp"
+msgstr ""
+
+#: setup/theme-functions.php:616
+msgid "TikTok Button"
+msgstr ""
+
+#: setup/theme-functions.php:616
+msgid "TikTok"
+msgstr ""
+
+#: setup/theme-functions.php:618
+msgid "Lastfm Button"
+msgstr ""
+
+#: setup/theme-functions.php:618
+msgid "Lastfm"
+msgstr ""
+
+#: setup/theme-functions.php:620
+msgid "Medium Button"
+msgstr ""
+
+#: setup/theme-functions.php:620
+msgid "Medium"
+msgstr ""
+
+#: setup/theme-functions.php:622
+msgid "Github Button"
+msgstr ""
+
+#: setup/theme-functions.php:622
+msgid "Github"
+msgstr ""
+
+#: setup/theme-functions.php:624
+msgid "Bitbucket Button"
+msgstr ""
+
+#: setup/theme-functions.php:624
+msgid "Bitbucket"
+msgstr ""
+
+#: setup/theme-functions.php:626
+msgid "Tumblr Button"
+msgstr ""
+
+#: setup/theme-functions.php:626
+msgid "Tumblr"
+msgstr ""
+
+#: setup/theme-functions.php:628
+msgid "Digg Button"
+msgstr ""
+
+#: setup/theme-functions.php:628
+msgid "Digg"
+msgstr ""
+
+#: setup/theme-functions.php:630
+msgid "Delicious Button"
+msgstr ""
+
+#: setup/theme-functions.php:630
+msgid "Delicious"
+msgstr ""
+
+#: setup/theme-functions.php:632
+msgid "Stumbleupon Button"
+msgstr ""
+
+#: setup/theme-functions.php:632
+msgid "Stumbleupon"
+msgstr ""
+
+#: setup/theme-functions.php:634
+msgid "Mix Button"
+msgstr ""
+
+#: setup/theme-functions.php:634
+msgid "Mix"
+msgstr ""
+
+#: setup/theme-functions.php:636
+msgid "Reddit Button"
+msgstr ""
+
+#: setup/theme-functions.php:636
+msgid "Reddit"
+msgstr ""
+
+#: setup/theme-functions.php:638
+msgid "Dribbble Button"
+msgstr ""
+
+#: setup/theme-functions.php:638
+msgid "Dribbble"
+msgstr ""
+
+#: setup/theme-functions.php:640
+msgid "Flipboard Button"
+msgstr ""
+
+#: setup/theme-functions.php:640
+msgid "Flipboard"
+msgstr ""
+
+#: setup/theme-functions.php:642
+msgid "Blogger Button"
+msgstr ""
+
+#: setup/theme-functions.php:642
+msgid "Blogger"
+msgstr ""
+
+#: setup/theme-functions.php:644
+msgid "Etsy Button"
+msgstr ""
+
+#: setup/theme-functions.php:644
+msgid "Etsy"
+msgstr ""
+
+#: setup/theme-functions.php:646
+msgid "Behance Button"
+msgstr ""
+
+#: setup/theme-functions.php:646
+msgid "Behance"
+msgstr ""
+
+#: setup/theme-functions.php:648
+msgid "Amazon Button"
+msgstr ""
+
+#: setup/theme-functions.php:648
+msgid "Amazon"
+msgstr ""
+
+#: setup/theme-functions.php:650
+msgid "Meetup Button"
+msgstr ""
+
+#: setup/theme-functions.php:650
+msgid "Meetup"
+msgstr ""
+
+#: setup/theme-functions.php:652
+msgid "Mixcloud Button"
+msgstr ""
+
+#: setup/theme-functions.php:652
+msgid "Mixcloud"
+msgstr ""
+
+#: setup/theme-functions.php:654
+msgid "Slack Button"
+msgstr ""
+
+#: setup/theme-functions.php:654
+msgid "Slack"
+msgstr ""
+
+#: setup/theme-functions.php:656
+msgid "Snapchat Button"
+msgstr ""
+
+#: setup/theme-functions.php:656
+msgid "Snapchat"
+msgstr ""
+
+#: setup/theme-functions.php:658
+msgid "Spotify Button"
+msgstr ""
+
+#: setup/theme-functions.php:658
+msgid "Spotify"
+msgstr ""
+
+#: setup/theme-functions.php:660
+msgid "Yelp Button"
+msgstr ""
+
+#: setup/theme-functions.php:660
+msgid "Yelp"
+msgstr ""
+
+#: setup/theme-functions.php:662
+msgid "WordPress Button"
+msgstr ""
+
+#: setup/theme-functions.php:662
+msgid "WordPress"
+msgstr ""
+
+#: setup/theme-functions.php:664
+msgid "Twitch Button"
+msgstr ""
+
+#: setup/theme-functions.php:664
+msgid "Twitch"
+msgstr ""
+
+#: setup/theme-functions.php:666
+msgid "Telegram Button"
+msgstr ""
+
+#: setup/theme-functions.php:666
+msgid "Telegram"
+msgstr ""
+
+#: setup/theme-functions.php:668
+msgid "Bandcamp Button"
+msgstr ""
+
+#: setup/theme-functions.php:668
+msgid "Bandcamp"
+msgstr ""
+
+#: setup/theme-functions.php:670
+msgid "Quora Button"
+msgstr ""
+
+#: setup/theme-functions.php:670
+msgid "Quora"
+msgstr ""
+
+#: setup/theme-functions.php:672
+msgid "Foursquare Button"
+msgstr ""
+
+#: setup/theme-functions.php:672
+msgid "Foursquare"
+msgstr ""
+
+#: setup/theme-functions.php:674
+msgid "DeviantArt Button"
+msgstr ""
+
+#: setup/theme-functions.php:674
+msgid "DeviantArt"
+msgstr ""
+
+#: setup/theme-functions.php:676
+msgid "IMDB Button"
+msgstr ""
+
+#: setup/theme-functions.php:676
+msgid "IMDB"
+msgstr ""
+
+#: setup/theme-functions.php:678
+msgid "VK Button"
+msgstr ""
+
+#: setup/theme-functions.php:678
+msgid "VK"
+msgstr ""
+
+#: setup/theme-functions.php:680
+msgid "Codepen Button"
+msgstr ""
+
+#: setup/theme-functions.php:680
+msgid "Codepen"
+msgstr ""
+
+#: setup/theme-functions.php:682
+msgid "JSFiddle Button"
+msgstr ""
+
+#: setup/theme-functions.php:682
+msgid "JSFiddle"
+msgstr ""
+
+#: setup/theme-functions.php:684
+msgid "Stack Overflow Button"
+msgstr ""
+
+#: setup/theme-functions.php:684
+msgid "Stack Overflow"
+msgstr ""
+
+#: setup/theme-functions.php:686
+msgid "Stack Exchange Button"
+msgstr ""
+
+#: setup/theme-functions.php:686
+msgid "Stack Exchange"
+msgstr ""
+
+#: setup/theme-functions.php:688
+msgid "BuySellAds Button"
+msgstr ""
+
+#: setup/theme-functions.php:688
+msgid "BuySellAds"
+msgstr ""
+
+#: setup/theme-functions.php:690
+msgid "500px Button"
+msgstr ""
+
+#: setup/theme-functions.php:690
+msgid "500px"
+msgstr ""
+
+#: setup/theme-functions.php:692
+msgid "Ello Button"
+msgstr ""
+
+#: setup/theme-functions.php:692
+msgid "Ello"
+msgstr ""
+
+#: setup/theme-functions.php:694
+msgid "Discord Button"
+msgstr ""
+
+#: setup/theme-functions.php:694
+msgid "Discord"
+msgstr ""
+
+#: setup/theme-functions.php:696
+msgid "Goodreads Button"
+msgstr ""
+
+#: setup/theme-functions.php:696
+msgid "Goodreads"
+msgstr ""
+
+#: setup/theme-functions.php:698
+msgid "Odnoklassniki Button"
+msgstr ""
+
+#: setup/theme-functions.php:698
+msgid "Odnoklassniki"
+msgstr ""
+
+#: setup/theme-functions.php:700
+msgid "Houzz Button"
+msgstr ""
+
+#: setup/theme-functions.php:700
+msgid "Houzz"
+msgstr ""
+
+#: setup/theme-functions.php:702
+msgid "Pocket Button"
+msgstr ""
+
+#: setup/theme-functions.php:702
+msgid "Pocket"
+msgstr ""
+
+#: setup/theme-functions.php:704
+msgid "XING Button"
+msgstr ""
+
+#: setup/theme-functions.php:704
+msgid "XING"
+msgstr ""
+
+#: setup/theme-functions.php:706
+msgid "Mastodon Button"
+msgstr ""
+
+#: setup/theme-functions.php:706
+msgid "Mastodon"
+msgstr ""
+
+#: setup/theme-functions.php:708
+msgid "Bluesky Button"
+msgstr ""
+
+#: setup/theme-functions.php:708
+msgid "Bluesky"
+msgstr ""
+
+#: setup/theme-functions.php:710
+msgid "Google Play Button"
+msgstr ""
+
+#: setup/theme-functions.php:710
+msgid "Google Play"
+msgstr ""
+
+#: setup/theme-functions.php:712
+msgid "SlideShare Button"
+msgstr ""
+
+#: setup/theme-functions.php:712
+msgid "SlideShare"
+msgstr ""
+
+#: setup/theme-functions.php:714
+msgid "Dropbox Button"
+msgstr ""
+
+#: setup/theme-functions.php:714
+msgid "Dropbox"
+msgstr ""
+
+#: setup/theme-functions.php:716
+msgid "PayPal Button"
+msgstr ""
+
+#: setup/theme-functions.php:716
+msgid "PayPal"
+msgstr ""
+
+#: setup/theme-functions.php:718
+msgid "Viadeo Button"
+msgstr ""
+
+#: setup/theme-functions.php:718
+msgid "Viadeo"
+msgstr ""
+
+#: setup/theme-functions.php:720
+msgid "Wikipedia Button"
+msgstr ""
+
+#: setup/theme-functions.php:720
+msgid "Wikipedia"
+msgstr ""
+
+#: setup/theme-functions.php:722
+msgid "Skype Button"
+msgstr ""
+
+#: setup/theme-functions.php:722
+msgid "Skype"
+msgstr ""
+
+#: setup/theme-functions.php:724
+msgid "Email Us Button"
+msgstr ""
+
+#: setup/theme-functions.php:724
+msgid "Email Us"
+msgstr ""
+
+#: setup/theme-functions.php:726
+msgid "RSS Button"
+msgstr ""
+
+#: setup/theme-functions.php:726
+msgid "RSS"
+msgstr ""
+
+#: setup/theme-functions.php:727
+msgid "Logout Button"
+msgstr ""
+
+#: setup/theme-functions.php:727
+msgid "Logout"
+msgstr ""
+
+#: setup/theme-functions.php:727
+msgid "Login / Register Button"
+msgstr ""
+
+#: setup/theme-functions.php:727
+msgid "Login / Register"
+msgstr ""
+
+#: setup/theme-functions.php:747
+msgid "Author: "
+msgstr ""
+
+#: setup/theme-functions.php:768
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#: setup/theme-functions.php:776
+#, php-format
+msgid "Tagged %s"
+msgstr ""
+
+#. translators: used between list items, there is a comma and space
+#: setup/theme-functions.php:794
+msgid "&nbsp;"
+msgstr ""
+
+#: setup/theme-functions.php:799 setup/theme-functions.php:875
+msgid "Posted in "
+msgstr ""
+
+#: setup/theme-functions.php:845
+msgid "0 Comment"
+msgstr ""
+
+#: setup/theme-functions.php:846
+msgid "1 Comment"
+msgstr ""
+
+#: setup/theme-functions.php:847
+msgid "% Comments"
+msgstr ""
+
+#. translators: used between list items, there is a space
+#: setup/theme-functions.php:869
+msgid ", "
+msgstr ""
+
+#. translators: %s: post title
+#: setup/theme-functions.php:953 setup/theme-functions.php:1060
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: setup/theme-functions.php:975
+#, php-format
+msgid "Edit<span class=\"screen-reader-text\"> %s</span>"
+msgstr ""
+
+#: setup/theme-functions.php:1121
+msgid "Posts navigation"
+msgstr ""
+
+#: setup/theme-functions.php:1152
+msgid "Older posts"
+msgstr ""
+
+#: setup/theme-functions.php:1153
+msgid "Newer posts"
+msgstr ""
+
+#: setup/theme-functions.php:1160
+msgid "&larr; Newer posts"
+msgstr ""
+
+#: setup/theme-functions.php:1161
+msgid "Older posts &rarr;"
+msgstr ""
+
+#: setup/theme-functions.php:1181
+msgid "%title &rarr;"
+msgstr ""
+
+#: setup/theme-functions.php:1182
+msgid "&larr; %title"
+msgstr ""
+
+#: setup/theme-functions.php:1395
+msgid "Skip to content"
+msgstr ""
+
+#: setup/theme-functions.php:1819
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: setup/theme-functions.php:1821
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#: setup/theme-functions.php:1823
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr ""
+
+#: setup/theme-functions.php:1847
+msgid "Menu Close Button"
+msgstr ""
+
+#: setup/theme-functions.php:1848
+msgid "Close"
+msgstr ""
+
+#: setup/theme-functions.php:1866 setup/theme-options.php:431
+msgid "Enter your search keyword..."
+msgstr ""
+
+#. translators: %s: post title.
+#: setup/theme-functions.php:2024 setup/theme-functions.php:2035
+#: setup/theme-functions.php:2069 setup/theme-functions.php:2119
+#, php-format
+msgid "Permanent Link to %s"
+msgstr ""
+
+#: setup/theme-functions.php:2258
+msgid "MagPal Button"
+msgstr ""
+
+#: setup/theme-options.php:124
+msgid "ON"
+msgstr ""
+
+#: setup/theme-options.php:125
+msgid "OFF"
+msgstr ""
+
+#: setup/theme-options.php:230
+msgid "Theme Options"
+msgstr ""
+
+#: setup/theme-options.php:252
+msgid ""
+"To change Background Color, need to remove background image first:- go to "
+"Appearance : Customize : Theme Options : Background Image"
+msgstr ""
+
+#: setup/theme-options.php:271
+msgid "Getting Started"
+msgstr ""
+
+#: setup/theme-options.php:271
+msgid ""
+"Thanks for your interest in MagPal! If you have any questions or run into "
+"any trouble, please visit us the following links. We will get you fixed up!"
+msgstr ""
+
+#: setup/theme-options.php:275
+msgid "Documentation"
+msgstr ""
+
+#: setup/theme-options.php:279
+msgid "Contact Us"
+msgstr ""
+
+#: setup/theme-options.php:285
+msgid "Header Hover Text Color"
+msgstr ""
+
+#: setup/theme-options.php:289
+msgid "Grid Posts Area Background Color"
+msgstr ""
+
+#: setup/theme-options.php:289
+msgid ""
+"Note: As the background color of grid posts areas, use this background color "
+"option instead of the default \"Background Color\" option."
+msgstr ""
+
+#: setup/theme-options.php:293
+msgid "Disable Grid Posts Area Background Color"
+msgstr ""
+
+#: setup/theme-options.php:293
+msgid ""
+"Checking this option disables \"Grid Posts Area Background Color\", making "
+"grid post areas use the default \"Background Color\" instead."
+msgstr ""
+
+#: setup/theme-options.php:293 setup/theme-options.php:305
+#: setup/theme-options.php:309 setup/theme-options.php:313
+#: setup/theme-options.php:321 setup/theme-options.php:325
+#: setup/theme-options.php:329 setup/theme-options.php:337
+#: setup/theme-options.php:341 setup/theme-options.php:345
+#: setup/theme-options.php:349 setup/theme-options.php:357
+#: setup/theme-options.php:365 setup/theme-options.php:369
+#: setup/theme-options.php:373 setup/theme-options.php:377
+#: setup/theme-options.php:381 setup/theme-options.php:385
+#: setup/theme-options.php:389 setup/theme-options.php:405
+#: setup/theme-options.php:409 setup/theme-options.php:413
+#: setup/theme-options.php:417 setup/theme-options.php:441
+#: setup/theme-options.php:453 setup/theme-options.php:457
+#: setup/theme-options.php:461 setup/theme-options.php:465
+#: setup/theme-options.php:469 setup/theme-options.php:477
+#: setup/theme-options.php:489 setup/theme-options.php:497
+#: setup/theme-options.php:501 setup/theme-options.php:505
+#: setup/theme-options.php:513 setup/theme-options.php:521
+#: setup/theme-options.php:525 setup/theme-options.php:529
+#: setup/theme-options.php:533 setup/theme-options.php:537
+#: setup/theme-options.php:545 setup/theme-options.php:549
+#: setup/theme-options.php:553 setup/theme-options.php:557
+#: setup/theme-options.php:561 setup/theme-options.php:565
+#: setup/theme-options.php:569 setup/theme-options.php:573
+#: setup/theme-options.php:577 setup/theme-options.php:585
+#: setup/theme-options.php:589 setup/theme-options.php:601
+#: setup/theme-options.php:609 setup/theme-options.php:613
+#: setup/theme-options.php:617 setup/theme-options.php:621
+#: setup/theme-options.php:625 setup/theme-options.php:633
+#: setup/theme-options.php:637 setup/theme-options.php:641
+#: setup/theme-options.php:645 setup/theme-options.php:649
+#: setup/theme-options.php:653 setup/theme-options.php:661
+#: setup/theme-options.php:665 setup/theme-options.php:945
+#: setup/theme-options.php:961 setup/theme-options.php:965
+#: setup/theme-options.php:973 setup/theme-options.php:977
+#: setup/theme-options.php:981 setup/theme-options.php:985
+#: setup/theme-options.php:989 setup/theme-options.php:993
+#: setup/theme-options.php:997 setup/theme-options.php:1001
+#: setup/theme-options.php:1005 setup/theme-options.php:1010
+#: setup/theme-options.php:1014 setup/theme-options.php:1022
+#: setup/theme-options.php:1046 setup/theme-options.php:1054
+#: setup/theme-options.php:1058 setup/theme-options.php:1062
+msgid "Yes"
+msgstr ""
+
+#: setup/theme-options.php:293 setup/theme-options.php:305
+#: setup/theme-options.php:309 setup/theme-options.php:313
+#: setup/theme-options.php:321 setup/theme-options.php:325
+#: setup/theme-options.php:329 setup/theme-options.php:337
+#: setup/theme-options.php:341 setup/theme-options.php:345
+#: setup/theme-options.php:349 setup/theme-options.php:357
+#: setup/theme-options.php:365 setup/theme-options.php:369
+#: setup/theme-options.php:373 setup/theme-options.php:377
+#: setup/theme-options.php:381 setup/theme-options.php:385
+#: setup/theme-options.php:389 setup/theme-options.php:405
+#: setup/theme-options.php:409 setup/theme-options.php:413
+#: setup/theme-options.php:417 setup/theme-options.php:441
+#: setup/theme-options.php:453 setup/theme-options.php:457
+#: setup/theme-options.php:461 setup/theme-options.php:465
+#: setup/theme-options.php:469 setup/theme-options.php:477
+#: setup/theme-options.php:489 setup/theme-options.php:497
+#: setup/theme-options.php:501 setup/theme-options.php:505
+#: setup/theme-options.php:513 setup/theme-options.php:521
+#: setup/theme-options.php:525 setup/theme-options.php:529
+#: setup/theme-options.php:533 setup/theme-options.php:537
+#: setup/theme-options.php:545 setup/theme-options.php:549
+#: setup/theme-options.php:553 setup/theme-options.php:557
+#: setup/theme-options.php:561 setup/theme-options.php:565
+#: setup/theme-options.php:569 setup/theme-options.php:573
+#: setup/theme-options.php:577 setup/theme-options.php:585
+#: setup/theme-options.php:589 setup/theme-options.php:601
+#: setup/theme-options.php:609 setup/theme-options.php:613
+#: setup/theme-options.php:617 setup/theme-options.php:621
+#: setup/theme-options.php:625 setup/theme-options.php:633
+#: setup/theme-options.php:637 setup/theme-options.php:641
+#: setup/theme-options.php:645 setup/theme-options.php:649
+#: setup/theme-options.php:653 setup/theme-options.php:661
+#: setup/theme-options.php:665 setup/theme-options.php:945
+#: setup/theme-options.php:961 setup/theme-options.php:965
+#: setup/theme-options.php:973 setup/theme-options.php:977
+#: setup/theme-options.php:981 setup/theme-options.php:985
+#: setup/theme-options.php:989 setup/theme-options.php:993
+#: setup/theme-options.php:997 setup/theme-options.php:1001
+#: setup/theme-options.php:1005 setup/theme-options.php:1010
+#: setup/theme-options.php:1014 setup/theme-options.php:1022
+#: setup/theme-options.php:1046 setup/theme-options.php:1054
+#: setup/theme-options.php:1058 setup/theme-options.php:1062
+msgid "No"
+msgstr ""
+
+#: setup/theme-options.php:297
+msgid "Menu Options"
+msgstr ""
+
+#: setup/theme-options.php:301
+msgid "Primary Menu Mobile Text"
+msgstr ""
+
+#: setup/theme-options.php:305
+msgid "Disable Primary Menu"
+msgstr ""
+
+#: setup/theme-options.php:309
+msgid "Hide Header Search Button"
+msgstr ""
+
+#: setup/theme-options.php:309
+msgid ""
+"This option has no effect if you checked the option: \"Disable Primary Menu\""
+msgstr ""
+
+#: setup/theme-options.php:313
+msgid "Disable Responsiveness(Mobile View) from Primary Menu"
+msgstr ""
+
+#: setup/theme-options.php:317
+msgid "Secondary Menu Mobile Text"
+msgstr ""
+
+#: setup/theme-options.php:321
+msgid "Disable Secondary Menu"
+msgstr ""
+
+#: setup/theme-options.php:325
+msgid "Disable Responsiveness(Mobile View) from Secondary Menu"
+msgstr ""
+
+#: setup/theme-options.php:325
+msgid ""
+"Prevent the secondary menu from switching to a mobile-friendly layout, "
+"forcing it to display in its desktop format on all screen sizes."
+msgstr ""
+
+#: setup/theme-options.php:329
+msgid "Do not Center Secondary Menu"
+msgstr ""
+
+#: setup/theme-options.php:333
+msgid "Header Options"
+msgstr ""
+
+#: setup/theme-options.php:337
+msgid "Hide Tagline"
+msgstr ""
+
+#: setup/theme-options.php:341
+msgid "Enable Sticky Feature on Header"
+msgstr ""
+
+#: setup/theme-options.php:341
+msgid ""
+"Turn off the sticky header feature, making it scroll normally with the page "
+"instead of staying fixed at the top."
+msgstr ""
+
+#: setup/theme-options.php:345
+msgid "Enable Sticky Feature on Header on Small Screen"
+msgstr ""
+
+#: setup/theme-options.php:345
+msgid ""
+"Keep the sticky header feature on smaller screens for easy access while "
+"scrolling. This option has no effect until you checked the option: \"Enable "
+"Sticky Feature on Header\""
+msgstr ""
+
+#: setup/theme-options.php:349
+msgid "Hide Header Content"
+msgstr ""
+
+#: setup/theme-options.php:353
+msgid "Logo Location"
+msgstr ""
+
+#: setup/theme-options.php:353
+msgid ""
+"Select how you want to display the site logo with site title and tagline."
+msgstr ""
+
+#: setup/theme-options.php:353
+msgid "Before Site Title and Tagline"
+msgstr ""
+
+#: setup/theme-options.php:353
+msgid "Above Site Title and Tagline"
+msgstr ""
+
+#: setup/theme-options.php:357
+msgid "Limit the Logo Width"
+msgstr ""
+
+#: setup/theme-options.php:361
+msgid "Max Width of the Logo"
+msgstr ""
+
+#: setup/theme-options.php:361
+msgid ""
+"Enter the max-width value for the logo. Default value is \"300px\". Note: "
+"This option has no effect until you check \"Limit the Logo Width\" option."
+msgstr ""
+
+#: setup/theme-options.php:365
+msgid "Hide Header Image from Everywhere"
+msgstr ""
+
+#: setup/theme-options.php:369
+msgid "Hide both Title and Description from Header Image"
+msgstr ""
+
+#: setup/theme-options.php:369
+msgid ""
+"Remove the title and description overlay from the header image for a cleaner "
+"look."
+msgstr ""
+
+#: setup/theme-options.php:373
+msgid "Hide Title from Header Image"
+msgstr ""
+
+#: setup/theme-options.php:373
+msgid ""
+"Hide header image title from all screen sizes. This option has no effect if "
+"you have checked the option: \"Hide both Title and Description from Header "
+"Image\""
+msgstr ""
+
+#: setup/theme-options.php:377
+msgid "Hide Description from Header Image"
+msgstr ""
+
+#: setup/theme-options.php:377
+msgid ""
+"Hide header image description from all screen sizes. This option has no "
+"effect if you have checked the option: \"Hide both Title and Description "
+"from Header Image\""
+msgstr ""
+
+#: setup/theme-options.php:381
+msgid "Show Header Image Title on Smaller Screens"
+msgstr ""
+
+#: setup/theme-options.php:381
+msgid ""
+"This option has no effect if you have checked any of these options: \"Hide "
+"both Title and Description from Header Image\", \"Hide Title from Header "
+"Image\""
+msgstr ""
+
+#: setup/theme-options.php:385
+msgid "Show Header Image Description on Smaller Screens"
+msgstr ""
+
+#: setup/theme-options.php:385
+msgid ""
+"This option has no effect if you have checked any of these options: \"Hide "
+"both Title and Description from Header Image\", \"Hide Description from "
+"Header Image\""
+msgstr ""
+
+#: setup/theme-options.php:389
+msgid "Add Custom Title/Custom Description to Header Image"
+msgstr ""
+
+#: setup/theme-options.php:389
+msgid ""
+"Display a custom title and description on the header image instead of the "
+"default site title and tagline."
+msgstr ""
+
+#: setup/theme-options.php:393
+msgid "Header Image Custom Title"
+msgstr ""
+
+#: setup/theme-options.php:397
+msgid "Header Image Custom Description"
+msgstr ""
+
+#: setup/theme-options.php:401
+msgid "Header Image Destination URL"
+msgstr ""
+
+#: setup/theme-options.php:401
+msgid ""
+"Enter the URL a visitor should go when he/she click on the header image. If "
+"you did not enter a URL below, header image will be linked to the homepage "
+"of your website."
+msgstr ""
+
+#: setup/theme-options.php:405
+msgid "Remove Destination URL from Header Image"
+msgstr ""
+
+#: setup/theme-options.php:405
+msgid ""
+"Disable the clickable link on the header image, making it non-interactive."
+msgstr ""
+
+#: setup/theme-options.php:409
+msgid "Open Header Image Destination URL in a New Window/Tab"
+msgstr ""
+
+#: setup/theme-options.php:409
+msgid ""
+"Enable this option to open the header image destination URL in a new browser "
+"tab or window when clicked."
+msgstr ""
+
+#: setup/theme-options.php:413
+msgid "Add rel=\"nofollow\" attribute to Header Image Destination URL"
+msgstr ""
+
+#: setup/theme-options.php:413
+msgid ""
+"Adds the rel=\"nofollow\" attribute to the header image link, preventing "
+"search engines from passing link equity."
+msgstr ""
+
+#: setup/theme-options.php:417
+msgid "Add a Minimum Height to Header Image on Smaller Screens"
+msgstr ""
+
+#: setup/theme-options.php:417
+msgid ""
+"Set a minimum height for the header image on smaller screens to maintain "
+"proper visibility."
+msgstr ""
+
+#: setup/theme-options.php:421
+msgid "Header Image Minimum Height on Smaller Screens"
+msgstr ""
+
+#: setup/theme-options.php:421
+msgid ""
+"Enter the minimum height value for header image height. Default is \"200px"
+"\". Note: This option has no effect until you check \"Add a Minimum Height "
+"to Header Image on Smaller Screens\" option."
+msgstr ""
+
+#: setup/theme-options.php:425
+msgid "Header Padding"
+msgstr ""
+
+#: setup/theme-options.php:425
+msgid "Enter the padding value for header content. Default is \"10px\"."
+msgstr ""
+
+#: setup/theme-options.php:429
+msgid "Header Image Alt Text"
+msgstr ""
+
+#: setup/theme-options.php:433
+msgid "Search Box Placeholder Text"
+msgstr ""
+
+#: setup/theme-options.php:433
+msgid ""
+"Set a custom placeholder text for the search box to guide users on what to "
+"search for."
+msgstr ""
+
+#: setup/theme-options.php:437
+msgid "Posts Grid Options"
+msgstr ""
+
+#: setup/theme-options.php:437
+msgid ""
+"To display your latest posts as a grid on your homepage, please set the "
+"\"Your homepage displays\" option to \"Your latest posts.\" You can find "
+"this setting in your WordPress Dashboard by navigating to \"Settings\" -> "
+"\"Reading\" -> \"Your homepage displays.\""
+msgstr ""
+
+#: setup/theme-options.php:441
+msgid "Hide HomePage Posts Heading"
+msgstr ""
+
+#: setup/theme-options.php:445
+msgid "HomePage Posts Heading"
+msgstr ""
+
+#: setup/theme-options.php:449
+msgid "Number of Posts per Page"
+msgstr ""
+
+#: setup/theme-options.php:449
+msgid "Set the maximum number of posts displayed on each blog page."
+msgstr ""
+
+#: setup/theme-options.php:453
+msgid "Hide Featured Images from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:457
+msgid "Hide Default Images from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:457
+msgid "The default image is shown when there is no featured image."
+msgstr ""
+
+#: setup/theme-options.php:461
+msgid "Hide Post Titles from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:465
+msgid "Remove Links of Post Titles from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:469
+msgid "Limit the Length of Post Titles in Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:473
+msgid "Maximum Length of Post Titles in Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:473
+msgid ""
+"Enter the maximum number of words need to display in grid post titles. "
+"Default is 6 words. This option only work if you have check the option "
+"\"Limit the Length of Post Titles in Grid Posts Summaries\"."
+msgstr ""
+
+#: setup/theme-options.php:477
+msgid "Hide Post Snippets from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:481
+msgid "Post Snippets Type of Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:481
+msgid "Post Excerpt"
+msgstr ""
+
+#: setup/theme-options.php:481
+msgid "Post Content"
+msgstr ""
+
+#: setup/theme-options.php:485
+msgid "Post Snippets Length of Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:485
+msgid ""
+"Enter the number of words need to display in the post summary. Default is 17 "
+"words."
+msgstr ""
+
+#: setup/theme-options.php:489
+msgid "Hide Post Dates from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:493
+msgid "Post Date Type for Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:493 setup/theme-options.php:541
+msgid "You can choose to display published or updated date of your post."
+msgstr ""
+
+#: setup/theme-options.php:493 setup/theme-options.php:541
+#: setup/theme-options.php:629
+msgid "Published"
+msgstr ""
+
+#: setup/theme-options.php:493 setup/theme-options.php:541
+#: setup/theme-options.php:629
+msgid "Updated"
+msgstr ""
+
+#: setup/theme-options.php:497
+msgid "Hide Post Authors from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:501
+msgid "Hide Comment Links from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:505
+msgid "Hide Post Categories from Posts Grid"
+msgstr ""
+
+#: setup/theme-options.php:509
+msgid "Post Options"
+msgstr ""
+
+#: setup/theme-options.php:513
+msgid "Hide Featured Image from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:517 setup/theme-options.php:605
+msgid "Featured Image Alignment"
+msgstr ""
+
+#: setup/theme-options.php:517
+msgid "Select the alignment of featured image in full post."
+msgstr ""
+
+#: setup/theme-options.php:517 setup/theme-options.php:605
+msgid "Center"
+msgstr ""
+
+#: setup/theme-options.php:517 setup/theme-options.php:605
+msgid "Wide"
+msgstr ""
+
+#: setup/theme-options.php:517 setup/theme-options.php:605
+msgid "Full"
+msgstr ""
+
+#: setup/theme-options.php:521 setup/theme-options.php:609
+msgid "Featured Image Link"
+msgstr ""
+
+#: setup/theme-options.php:521
+msgid ""
+"Do you want the featured image in a single post to be linked to its post?"
+msgstr ""
+
+#: setup/theme-options.php:525
+msgid "Move Featured Image to Bottom of Full Post Title"
+msgstr ""
+
+#: setup/theme-options.php:525
+msgid "Display the featured image beneath the post title instead of above it."
+msgstr ""
+
+#: setup/theme-options.php:529
+msgid "Hide Post Header from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:533
+msgid "Remove Link from Full Post Title"
+msgstr ""
+
+#: setup/theme-options.php:537
+msgid "Hide Post Date from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:541
+msgid "Post Date Type for Full Post"
+msgstr ""
+
+#: setup/theme-options.php:545
+msgid "Hide Post Author from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:549
+msgid "Hide Comment Link from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:553
+msgid "Hide Comments/Comment Form from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:557
+msgid "Hide Post Categories from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:561
+msgid "Hide Post Tags from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:565
+msgid "Hide Breadcrumbs from Full Post"
+msgstr ""
+
+#: setup/theme-options.php:565
+msgid ""
+"Note: You need to install and activate \"Yoast SEO\" plugin to display "
+"breadcrumbs."
+msgstr ""
+
+#: setup/theme-options.php:569
+msgid "Hide Author Bio Box"
+msgstr ""
+
+#: setup/theme-options.php:573
+msgid "Hide Post Edit Link"
+msgstr ""
+
+#: setup/theme-options.php:577
+msgid "Do not Underline the Links within the Content"
+msgstr ""
+
+#: setup/theme-options.php:581
+msgid "Post/Posts Navigation Options"
+msgstr ""
+
+#: setup/theme-options.php:585
+msgid "Hide Post Navigation from Full Posts"
+msgstr ""
+
+#: setup/theme-options.php:589
+msgid "Hide Posts Navigation from Home/Archive/Search Pages"
+msgstr ""
+
+#: setup/theme-options.php:593
+msgid "Posts Navigation Type"
+msgstr ""
+
+#: setup/theme-options.php:593
+msgid ""
+"Select posts navigation type you need. If you activate WP-PageNavi plugin, "
+"this navigation will be replaced by WP-PageNavi navigation."
+msgstr ""
+
+#: setup/theme-options.php:593
+msgid "Normal Navigation"
+msgstr ""
+
+#: setup/theme-options.php:593
+msgid "Numbered Navigation"
+msgstr ""
+
+#: setup/theme-options.php:597
+msgid "Page Options"
+msgstr ""
+
+#: setup/theme-options.php:601
+msgid "Hide Featured Image from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:605
+msgid "Select the alignment of featured image in single page."
+msgstr ""
+
+#: setup/theme-options.php:609
+msgid "Do you want the featured image in a page to be linked to its page?"
+msgstr ""
+
+#: setup/theme-options.php:613
+msgid "Move Featured Image to Bottom of Page Title"
+msgstr ""
+
+#: setup/theme-options.php:613
+msgid "Display the featured image beneath the page title instead of above it."
+msgstr ""
+
+#: setup/theme-options.php:617
+msgid "Hide Page Header from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:621
+msgid "Remove Link from Single Page Title"
+msgstr ""
+
+#: setup/theme-options.php:625
+msgid "Hide Posted Date from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:629
+msgid "Page Date Type"
+msgstr ""
+
+#: setup/theme-options.php:629
+msgid "You can choose to display published or updated date of your page."
+msgstr ""
+
+#: setup/theme-options.php:633
+msgid "Hide Page Author from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:637
+msgid "Hide Comment Link from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:641
+msgid "Hide Comments/Comment Form from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:645
+msgid "Hide Edit Link from Single Page"
+msgstr ""
+
+#: setup/theme-options.php:649
+msgid "Hide Page Header from Static Homepage"
+msgstr ""
+
+#: setup/theme-options.php:653
+msgid ""
+"Hide Page Meta Data (Page Date, Page Author, Comment Link) from Static "
+"Homepage"
+msgstr ""
+
+#: setup/theme-options.php:657
+msgid "Social Links Options"
+msgstr ""
+
+#: setup/theme-options.php:661
+msgid "Hide Footer Social + Login/Logout Buttons"
+msgstr ""
+
+#: setup/theme-options.php:661
+msgid ""
+"If you checked this option, all buttons will disappear from footer. There is "
+"no any effect from these option: \"Show Login/Logout Button in Footer\"."
+msgstr ""
+
+#: setup/theme-options.php:665
+msgid "Show Login/Logout Button in Footer"
+msgstr ""
+
+#: setup/theme-options.php:665
+msgid ""
+"This option has no effect if you checked the option: \"Hide Footer Social + "
+"Login/Logout Buttons\""
+msgstr ""
+
+#: setup/theme-options.php:669
+msgid "X URL"
+msgstr ""
+
+#: setup/theme-options.php:673
+msgid "Facebook URL"
+msgstr ""
+
+#: setup/theme-options.php:677
+msgid "Threads URL"
+msgstr ""
+
+#: setup/theme-options.php:681
+msgid "Pinterest URL"
+msgstr ""
+
+#: setup/theme-options.php:685
+msgid "Linkedin Link"
+msgstr ""
+
+#: setup/theme-options.php:689
+msgid "Instagram Link"
+msgstr ""
+
+#: setup/theme-options.php:693
+msgid "VK Link"
+msgstr ""
+
+#: setup/theme-options.php:697
+msgid "Flickr Link"
+msgstr ""
+
+#: setup/theme-options.php:701
+msgid "Youtube URL"
+msgstr ""
+
+#: setup/theme-options.php:705
+msgid "Vimeo URL"
+msgstr ""
+
+#: setup/theme-options.php:709
+msgid "Soundcloud URL"
+msgstr ""
+
+#: setup/theme-options.php:713
+msgid "Messenger URL"
+msgstr ""
+
+#: setup/theme-options.php:717
+msgid "WhatsApp URL"
+msgstr ""
+
+#: setup/theme-options.php:721
+msgid "TikTok URL"
+msgstr ""
+
+#: setup/theme-options.php:725
+msgid "Lastfm URL"
+msgstr ""
+
+#: setup/theme-options.php:729
+msgid "Medium URL"
+msgstr ""
+
+#: setup/theme-options.php:733
+msgid "Github URL"
+msgstr ""
+
+#: setup/theme-options.php:737
+msgid "Bitbucket URL"
+msgstr ""
+
+#: setup/theme-options.php:741
+msgid "Tumblr URL"
+msgstr ""
+
+#: setup/theme-options.php:745
+msgid "Digg URL"
+msgstr ""
+
+#: setup/theme-options.php:749
+msgid "Delicious URL"
+msgstr ""
+
+#: setup/theme-options.php:753
+msgid "Stumbleupon URL"
+msgstr ""
+
+#: setup/theme-options.php:757
+msgid "Mix URL"
+msgstr ""
+
+#: setup/theme-options.php:761
+msgid "Reddit URL"
+msgstr ""
+
+#: setup/theme-options.php:765
+msgid "Dribbble URL"
+msgstr ""
+
+#: setup/theme-options.php:769
+msgid "Flipboard URL"
+msgstr ""
+
+#: setup/theme-options.php:773
+msgid "Blogger URL"
+msgstr ""
+
+#: setup/theme-options.php:777
+msgid "Etsy URL"
+msgstr ""
+
+#: setup/theme-options.php:781
+msgid "Behance URL"
+msgstr ""
+
+#: setup/theme-options.php:785
+msgid "Amazon URL"
+msgstr ""
+
+#: setup/theme-options.php:789
+msgid "Meetup URL"
+msgstr ""
+
+#: setup/theme-options.php:793
+msgid "Mixcloud URL"
+msgstr ""
+
+#: setup/theme-options.php:797
+msgid "Slack URL"
+msgstr ""
+
+#: setup/theme-options.php:801
+msgid "Snapchat URL"
+msgstr ""
+
+#: setup/theme-options.php:805
+msgid "Spotify URL"
+msgstr ""
+
+#: setup/theme-options.php:809
+msgid "Yelp URL"
+msgstr ""
+
+#: setup/theme-options.php:813
+msgid "WordPress URL"
+msgstr ""
+
+#: setup/theme-options.php:817
+msgid "Twitch URL"
+msgstr ""
+
+#: setup/theme-options.php:821
+msgid "Telegram URL"
+msgstr ""
+
+#: setup/theme-options.php:825
+msgid "Bandcamp URL"
+msgstr ""
+
+#: setup/theme-options.php:829
+msgid "Quora URL"
+msgstr ""
+
+#: setup/theme-options.php:833
+msgid "Foursquare URL"
+msgstr ""
+
+#: setup/theme-options.php:837
+msgid "DeviantArt URL"
+msgstr ""
+
+#: setup/theme-options.php:841
+msgid "IMDB URL"
+msgstr ""
+
+#: setup/theme-options.php:845
+msgid "Codepen URL"
+msgstr ""
+
+#: setup/theme-options.php:849
+msgid "JSFiddle URL"
+msgstr ""
+
+#: setup/theme-options.php:853
+msgid "Stack Overflow URL"
+msgstr ""
+
+#: setup/theme-options.php:857
+msgid "Stack Exchange URL"
+msgstr ""
+
+#: setup/theme-options.php:861
+msgid "BuySellAds URL"
+msgstr ""
+
+#: setup/theme-options.php:865
+msgid "500px URL"
+msgstr ""
+
+#: setup/theme-options.php:869
+msgid "Ello URL"
+msgstr ""
+
+#: setup/theme-options.php:873
+msgid "Discord URL"
+msgstr ""
+
+#: setup/theme-options.php:877
+msgid "Goodreads URL"
+msgstr ""
+
+#: setup/theme-options.php:881
+msgid "Odnoklassniki URL"
+msgstr ""
+
+#: setup/theme-options.php:885
+msgid "Houzz URL"
+msgstr ""
+
+#: setup/theme-options.php:889
+msgid "Pocket URL"
+msgstr ""
+
+#: setup/theme-options.php:893
+msgid "XING URL"
+msgstr ""
+
+#: setup/theme-options.php:897
+msgid "Mastodon URL"
+msgstr ""
+
+#: setup/theme-options.php:901
+msgid "Bluesky URL"
+msgstr ""
+
+#: setup/theme-options.php:905
+msgid "Google Play URL"
+msgstr ""
+
+#: setup/theme-options.php:909
+msgid "SlideShare URL"
+msgstr ""
+
+#: setup/theme-options.php:913
+msgid "Dropbox URL"
+msgstr ""
+
+#: setup/theme-options.php:917
+msgid "PayPal URL"
+msgstr ""
+
+#: setup/theme-options.php:921
+msgid "Viadeo URL"
+msgstr ""
+
+#: setup/theme-options.php:925
+msgid "Wikipedia URL"
+msgstr ""
+
+#: setup/theme-options.php:929
+msgid "Skype Username"
+msgstr ""
+
+#: setup/theme-options.php:933
+msgid "Email Address"
+msgstr ""
+
+#: setup/theme-options.php:937
+msgid "RSS Feed URL"
+msgstr ""
+
+#: setup/theme-options.php:941
+msgid "Sidebar Options"
+msgstr ""
+
+#: setup/theme-options.php:945
+msgid "Disable Off-Canvas Sidebar"
+msgstr ""
+
+#: setup/theme-options.php:949
+msgid "Width of Off-Canvas Sidebar"
+msgstr ""
+
+#: setup/theme-options.php:949
+msgid ""
+"Enter the numerical pixel width value of the off-canvas sidebar. Default is "
+"350."
+msgstr ""
+
+#: setup/theme-options.php:953
+msgid "Footer Options"
+msgstr ""
+
+#: setup/theme-options.php:957
+msgid "Footer copyright notice"
+msgstr ""
+
+#: setup/theme-options.php:961
+msgid "Hide Footer Widgets"
+msgstr ""
+
+#: setup/theme-options.php:961
+msgid ""
+"When you enable this option, it will hide your footer widgets across the "
+"entire site."
+msgstr ""
+
+#: setup/theme-options.php:965
+msgid "Disable Back to Top Button"
+msgstr ""
+
+#: setup/theme-options.php:969
+msgid "Archive Pages Options"
+msgstr ""
+
+#: setup/theme-options.php:973
+msgid "Hide Category Title from Category Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:977
+msgid "Hide Category Description from Category Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:981
+msgid "Remove Word \"Category:\" from Category Archive Pages Titles"
+msgstr ""
+
+#: setup/theme-options.php:985
+msgid "Hide Tag Title from Tag Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:989
+msgid "Hide Tag Description from Tag Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:993
+msgid "Remove Word \"Tag:\" from Tag Archive Pages Titles"
+msgstr ""
+
+#: setup/theme-options.php:997
+msgid "Hide Author Title from Author Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:1001
+msgid "Hide Author Description from Author Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:1005
+msgid "Remove Word \"Author:\" from Author Archive Pages Titles"
+msgstr ""
+
+#: setup/theme-options.php:1010
+msgid "Hide Title from Year/Month/Day Archive Pages"
+msgstr ""
+
+#: setup/theme-options.php:1014
+msgid ""
+"Remove Words \"Year:\"/\"Month:\"/\"Day:\" from Year/Month/Day Archive Pages "
+"Titles"
+msgstr ""
+
+#: setup/theme-options.php:1018
+msgid "Search and 404 Pages Options"
+msgstr ""
+
+#: setup/theme-options.php:1022
+msgid "Hide Search Results Heading"
+msgstr ""
+
+#: setup/theme-options.php:1026
+msgid "Search Results Heading"
+msgstr ""
+
+#: setup/theme-options.php:1026
+msgid "Enter a sentence to display before the search query."
+msgstr ""
+
+#: setup/theme-options.php:1028 template-parts/content-none.php:22
+msgid "Nothing Found"
+msgstr ""
+
+#: setup/theme-options.php:1030
+msgid "No Search Results Heading"
+msgstr ""
+
+#: setup/theme-options.php:1030
+msgid "Enter a heading to display when no search results are found."
+msgstr ""
+
+#: setup/theme-options.php:1032 template-parts/content-none.php:55
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: setup/theme-options.php:1034
+msgid "No Search Results Message"
+msgstr ""
+
+#: setup/theme-options.php:1034
+msgid "Enter a message to display when no search results are found."
+msgstr ""
+
+#: setup/theme-options.php:1038
+msgid "404 Error Page Heading"
+msgstr ""
+
+#: setup/theme-options.php:1038
+msgid "Enter the heading for the 404 error page."
+msgstr ""
+
+#: setup/theme-options.php:1042
+msgid "Error 404 Message"
+msgstr ""
+
+#: setup/theme-options.php:1042
+msgid "Enter a message to display on the 404 error page."
+msgstr ""
+
+#: setup/theme-options.php:1046
+msgid "Hide Search Box from 404 Page"
+msgstr ""
+
+#: setup/theme-options.php:1050
+msgid "Other Options"
+msgstr ""
+
+#: setup/theme-options.php:1054
+msgid "Enable Gutenberg Widget Block Editor"
+msgstr ""
+
+#: setup/theme-options.php:1058
+msgid "Disable Site Loading Animation"
+msgstr ""
+
+#: setup/theme-options.php:1058
+msgid ""
+"You can turn off the animation displayed while the site loads, allowing "
+"pages to appear instantly."
+msgstr ""
+
+#: setup/theme-options.php:1062
+msgid "Disable FitVids.JS"
+msgstr ""
+
+#: setup/theme-options.php:1062
+msgid ""
+"You can disable fitvids.js script if you are not using videos on your "
+"website or if you do not want fluid width videos in your post content."
+msgstr ""
+
+#: setup/theme-options.php:1066
+msgid "Upgrade to Pro Version"
+msgstr ""
+
+#: setup/theme-options.php:1071
+msgid "MagPal Pro"
+msgstr ""
+
+#: setup/theme-options.php:1074
+msgid "Do you enjoy MagPal? Upgrade to MagPal Pro now and get:"
+msgstr ""
+
+#: setup/theme-options.php:1076
+msgid "Color Options"
+msgstr ""
+
+#: setup/theme-options.php:1077
+msgid "Font Options"
+msgstr ""
+
+#: setup/theme-options.php:1078
+msgid "10 Thumbnail Size Options for Post Grids"
+msgstr ""
+
+#: setup/theme-options.php:1079
+msgid "Grid Item Size Options for Post Grids"
+msgstr ""
+
+#: setup/theme-options.php:1080
+msgid "Width Options for Different Layout Areas"
+msgstr ""
+
+#: setup/theme-options.php:1081
+msgid "6 Header Layouts"
+msgstr ""
+
+#: setup/theme-options.php:1082
+msgid ""
+"Grid Featured Posts Widget (Recent/Categories/Tags/Post IDs based) - with "
+"capability to display posts according to Likes/Views/Comments/Dates/... and "
+"there are many options"
+msgstr ""
+
+#: setup/theme-options.php:1083
+msgid ""
+"List Featured Posts Widget (Recent/Categories/Tags/Post IDs based) - with "
+"capability to display posts according to Likes/Views/Comments/Dates/... and "
+"there are many options"
+msgstr ""
+
+#: setup/theme-options.php:1084
+msgid ""
+"Tabbed Featured Posts Widget (Recent/Categories/Tags/Post IDs based) - with "
+"capability to display posts according to Likes/Views/Comments/Dates/... and "
+"there are many options"
+msgstr ""
+
+#: setup/theme-options.php:1085
+msgid ""
+"News Ticker (Recent/Categories/Tags/Post IDs based) - It can display posts "
+"according to Likes/Views/Comments/Dates/... and there are many options."
+msgstr ""
+
+#: setup/theme-options.php:1086
+msgid ""
+"Advanced Header Image Support – Assign unique images, links, titles, and "
+"descriptions for each post or page"
+msgstr ""
+
+#: setup/theme-options.php:1087
+msgid "Footer with Layout Options (1/2/3/4/5/6 columns)"
+msgstr ""
+
+#: setup/theme-options.php:1088
+msgid "Custom Page Templates"
+msgstr ""
+
+#: setup/theme-options.php:1089
+msgid "Settings Panel to Control Options in Each Post"
+msgstr ""
+
+#: setup/theme-options.php:1090
+msgid "Settings Panel to Control Options in Each Page"
+msgstr ""
+
+#: setup/theme-options.php:1091
+msgid "Posts Likes System"
+msgstr ""
+
+#: setup/theme-options.php:1092
+msgid "Posts Views Counter"
+msgstr ""
+
+#: setup/theme-options.php:1093
+msgid "Infinite Scroll and Load More Features for Post Grids"
+msgstr ""
+
+#: setup/theme-options.php:1094
+msgid "Display Ads/Custom Contents between Posts in the Grid"
+msgstr ""
+
+#: setup/theme-options.php:1095
+msgid "About and Social Widget – Supports 60+ social media buttons"
+msgstr ""
+
+#: setup/theme-options.php:1096
+msgid "Post Share Buttons - 25+ Social Networks are Supported"
+msgstr ""
+
+#: setup/theme-options.php:1097
+msgid "Related Posts (Categories/Tags/Author/Post IDs based) with Many Options"
+msgstr ""
+
+#: setup/theme-options.php:1098
+msgid "Author Bio Box with Social Buttons - 60+ Social Buttons"
+msgstr ""
+
+#: setup/theme-options.php:1099
+msgid ""
+"Ad Placement Options – Add ads below post titles and within post content"
+msgstr ""
+
+#: setup/theme-options.php:1100
+msgid "Disable Google Fonts Option – Optimize for faster loading"
+msgstr ""
+
+#: setup/theme-options.php:1101
+msgid "Post Navigation with Thumbnails"
+msgstr ""
+
+#: setup/theme-options.php:1102
+msgid "Additional Widget Areas"
+msgstr ""
+
+#: setup/theme-options.php:1103
+msgid "Built-in Contact Form"
+msgstr ""
+
+#: setup/theme-options.php:1104
+msgid "WooCommerce Compatibility"
+msgstr ""
+
+#: setup/theme-options.php:1105
+msgid "Elementor Pro Support"
+msgstr ""
+
+#: setup/theme-options.php:1106
+msgid "Yoast SEO Breadcrumbs Support"
+msgstr ""
+
+#: setup/theme-options.php:1107
+msgid "Full RTL Language Support"
+msgstr ""
+
+#: setup/theme-options.php:1108
+msgid "Search Engine Optimized (SEO)"
+msgstr ""
+
+#: setup/theme-options.php:1109
+msgid "Extensive Theme Options in the Customizer"
+msgstr ""
+
+#: setup/theme-options.php:1110
+msgid "And Many More Features…"
+msgstr ""
+
+#: setup/theme-options.php:1112
+msgid "Upgrade To MagPal PRO"
+msgstr ""
+
+#: sidebar-offcanvas.php:23
+msgid ""
+"Add widgets to this off-canvas sidebar by going to your \"WordPress Dashboard"
+"\" : \"Appearance\" : \"Widgets\"."
+msgstr ""
+
+#: sidebar-offcanvas.php:27
+msgid "Close Sidebar"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:36
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:64
+msgid ""
+"It seems we can’t find what you’re looking for. Perhaps searching can help."
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-page.php:44 template-parts/content-single.php:50
+#, php-format
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> \"%s\"</span> <span "
+"class=\"meta-nav\">&rarr;</span>"
+msgstr ""
+
+#: template-parts/content-page.php:55 template-parts/content-single.php:61
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-page.php:71
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "MagPal"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://themesdna.com/magpal-wordpress-theme/"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "ThemesDNA"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://themesdna.com/"
+msgstr ""
